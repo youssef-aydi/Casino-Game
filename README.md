@@ -1,6 +1,6 @@
-# Casino TextIO Game
+# Casino Game
 
-Casino TextIO Game is a casino simulator developped using Java and MySQL. It has an account system, a balance system, game stats, transactions history and two games that any user can enjoy:
+Casino Game is a casino simulator developped using Java and MySQL. It has an account system, a balance system, game stats, transactions history and two games that any user can enjoy:
 
 - Blackjack: The most widely played casino banking game in the world. The goal of Blackjack is to collect cards that total more points than the dealer, without going over 21
 
@@ -21,8 +21,9 @@ Casino TextIO Game is a casino simulator developped using Java and MySQL. It has
 The project was originally developed by:
 
 - [Aymen HAMMAMI](https://github.com/aymendps)
-- [Aziz MAAZOUZ](https://github.com/aziz-maazouz)
 - [Youssef AYDI](https://github.com/youssef-aydi)
+- [Aziz MAAZOUZ](https://github.com/aziz-maazouz)
+
 
 ## License
 
